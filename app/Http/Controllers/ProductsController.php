@@ -209,7 +209,7 @@ class ProductsController extends Controller
     public function destroy(Product $product)
     {
         if ($product->file_name && $product->file_name !== 'no_image.jpg') {
-            Storage::disk('public')->delete('product_images/' . $product->file_name);
+            Storage::disk('public')->delete('products/' . $product->file_name);
         }
 
         $productName = $product->name;

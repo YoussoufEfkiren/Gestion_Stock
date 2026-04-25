@@ -87,7 +87,7 @@ class DocumentsController extends Controller
             'date_to' => $request->date_to
         ]);
 
-        return $pdf->download('Bons-de-Livraison.pdf' . now()->format('Y-m-d') . '.pdf');
+        return $pdf->download('Bons-de-Livraison-' . now()->format('Y-m-d') . '.pdf');
     }
 
     public function printAllPurchases(Request $request)
